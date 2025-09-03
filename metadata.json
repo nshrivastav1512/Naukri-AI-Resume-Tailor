@@ -1,0 +1,5 @@
+{
+  "name": "Naukri AI Resume Tailor",
+  "description": "An intelligent web application that uses the Gemini API to analyze job descriptions from Naukri.com, score your resume's relevance, and automatically tailor it to highlight the best-matching skills and experience, increasing your chances of landing an interview.",
+  "requestFramePermissions": []
+}
